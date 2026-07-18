@@ -1,0 +1,67 @@
+@media (max-width: 767px) {
+    .container {
+        padding: 130px 0 50px 0;
+    }
+
+    .track-content {
+        width: 100%;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .track-result-header {
+        padding: 20px;
+    }
+
+    .track-title {
+        font-size: 18px;
+        padding: 16px;
+    }
+
+    .track-action {
+        padding: 16px;
+    }
+
+    .track-result-header {
+        padding: 16px;
+    }
+
+    .track-id {
+        font-size: 16px;
+    }
+
+    .track-info {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 420px) {
+    .track-title {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    .track-action {
+        padding: 14px;
+    }
+
+    .track-result-header {
+        padding: 14px;
+    }
+
+    .track-id {
+        font-size: 14px;
+    }
+
+    .track-route-address {
+        font-size: 12px;
+    }
+
+    .track-status-text {
+        font-size: 11px;
+    }
+
+    .track-info {
+        padding: 14px;
+    }
+}

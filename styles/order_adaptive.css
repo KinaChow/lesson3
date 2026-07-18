@@ -1,0 +1,442 @@
+
+
+@media (max-width: 767px) {
+    .main {
+        left: 10px;
+        right: 10px;
+        top: 50%;
+        bottom: 12px;
+        width: auto;
+        max-width: none;
+    }
+
+    .main-content {
+        padding: 12px 14px 14px 14px;
+        gap: 14px;
+    }
+
+    .main-header {
+        padding: 14px 14px 10px 14px;
+    }
+
+    .main-title {
+        font-size: 18px;
+    }
+
+    .main-text {
+        font-size: 11px;
+    }
+
+    .main-field {
+        height: 44px;
+        padding: 8px 10px;
+        gap: 8px;
+        margin-top: 4px;
+    }
+
+    .main-pin {
+        width: 24px;
+        height: 24px;
+    }
+
+    .main-pin::before {
+        width: 6px;
+        height: 6px;
+    }
+
+    input, textarea {
+        font-size: 13px;
+    }
+
+    .main-size-card {
+        padding: 8px;
+        min-height: 120px;
+    }
+
+    .main-size-label {
+        font-size: 13px;
+    }
+
+    .main-size-rate {
+        font-size: 11px;
+    }
+
+    .main-size-media {
+        height: 45px;
+        margin-top: 6px;
+    }
+
+    .main-size-description {
+        font-size: 11px;
+        margin-top: 6px;
+    }
+
+    .main-result {
+        padding: 10px;
+    }
+
+    .main-result-title {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .main-result-line {
+        font-size: 12px;
+    }
+
+    .main-price-value {
+        font-size: 18px;
+    }
+
+    .main-order-box {
+        padding: 10px;
+    }
+
+    .order-fields {
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+    }
+
+    .main-order-title {
+        font-size: 13px;
+    }
+
+    .button {
+        height: 40px;
+        font-size: 13px;
+    }
+
+    .main-submit-request {
+        margin-top: 4px;
+    }
+
+    .main-success-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    .main-success-title {
+        font-size: 13px;
+    }
+
+    .main-success-subtitle {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-sizes {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 4px;
+    }
+
+    .main-size-card {
+        min-height: 105px;
+        padding: 6px;
+    }
+
+    .main-size-label {
+        font-size: 12px;
+    }
+
+    .main-size-rate {
+        font-size: 10px;
+    }
+
+    .main-size-media {
+        height: 38px;
+        margin-top: 4px;
+    }
+
+    .main-size-description {
+        font-size: 10px;
+        margin-top: 4px;
+    }
+
+    .main-size-top {
+        flex-wrap: wrap;
+        gap: 2px;
+    }
+}
+
+@media (max-width: 420px) {
+    .main {
+        left: 8px;
+        right: 8px;
+        top: 48%;
+        bottom: 8px;
+    }
+
+    .main-sizes {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px;
+    }
+
+    .main-size-card {
+        min-height: 110px;
+        padding: 8px;
+    }
+
+    .main-header {
+        padding: 10px 12px 8px 12px;
+    }
+
+    .main-title {
+        font-size: 16px;
+    }
+
+    .main-text {
+        font-size: 10px;
+        margin-top: 3px;
+    }
+
+    .main-content {
+        padding: 10px 12px 12px 12px;
+        gap: 12px;
+    }
+
+    .main-field {
+        height: 40px;
+        padding: 6px 8px;
+        gap: 6px;
+        margin-top: 3px;
+        border-radius: 8px;
+    }
+
+    .main-pin {
+        width: 20px;
+        height: 20px;
+        border-radius: 6px;
+    }
+
+    .main-pin::before {
+        width: 5px;
+        height: 5px;
+    }
+
+    input, textarea {
+        font-size: 12px;
+    }
+
+    textarea {
+        min-height: 60px;
+    }
+
+    .main-block-title {
+        font-size: 11px;
+    }
+
+    .order-fields {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .main-field.textarea {
+        min-height: auto;
+    }
+
+    .button {
+        height: 36px;
+        font-size: 12px;
+        border-radius: 8px;
+    }
+
+    .main-result {
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+    .main-result-title {
+        font-size: 11px;
+        margin-bottom: 8px;
+    }
+
+    .main-result-line {
+        font-size: 11px;
+    }
+
+    .main-price {
+        margin-top: 12px;
+        padding-top: 8px;
+    }
+
+    .main-price-label {
+        font-size: 11px;
+    }
+
+    .main-price-value {
+        font-size: 16px;
+    }
+
+    .main-order-box {
+        padding: 8px;
+        border-radius: 8px;
+    }
+
+    .main-order-title {
+        font-size: 12px;
+        margin-bottom: 6px;
+    }
+
+    .main-block-info-row.extra-info {
+        margin-top: 10px;
+    }
+
+    .main-submit-request {
+        margin-top: 4px;
+    }
+
+    .main-success-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .main-success-title {
+        font-size: 12px;
+    }
+
+    .main-success-subtitle {
+        font-size: 10px;
+    }
+
+    .main-order-success {
+        padding: 16px 8px;
+        gap: 8px;
+    }
+}
+
+
+@media (max-width: 360px) {
+    .main {
+        left: 4px;
+        right: 4px;
+        top: 46%;
+        bottom: 4px;
+        border-radius: 14px;
+    }
+
+    .main-size-card {
+        min-height: 95px;
+        padding: 6px;
+        border-radius: 8px;
+    }
+
+    .main-size-label {
+        font-size: 11px;
+    }
+
+    .main-size-rate {
+        font-size: 9px;
+    }
+
+    .main-size-media {
+        height: 32px;
+    }
+
+    .main-size-description {
+        font-size: 9px;
+    }
+
+    .main-header {
+        padding: 8px 10px 6px 10px;
+    }
+
+    .main-title {
+        font-size: 14px;
+    }
+
+    .main-text {
+        font-size: 9px;
+    }
+
+    .main-content {
+        padding: 8px 10px 10px 10px;
+        gap: 10px;
+    }
+
+    .main-field {
+        height: 36px;
+        padding: 4px 6px;
+        gap: 4px;
+        border-radius: 6px;
+    }
+
+    .main-pin {
+        width: 18px;
+        height: 18px;
+        border-radius: 4px;
+    }
+
+    .main-pin::before {
+        width: 4px;
+        height: 4px;
+    }
+
+    input, textarea {
+        font-size: 11px;
+    }
+
+    .button {
+        height: 32px;
+        font-size: 11px;
+        border-radius: 6px;
+    }
+
+    .main-result-title {
+        font-size: 10px;
+    }
+
+    .main-result-line {
+        font-size: 10px;
+    }
+
+    .main-price-value {
+        font-size: 14px;
+    }
+}
+
+=
+@media (min-width: 768px) and (max-width: 1024px) {
+    .main {
+        width: 320px;
+        left: 16px;
+        top: 100px;
+    }
+
+    .main-content {
+        padding: 12px 14px 14px 14px;
+        gap: 14px;
+    }
+
+    .main-size-card {
+        padding: 8px;
+        min-height: 120px;
+    }
+
+    .main-size-media {
+        height: 45px;
+    }
+
+    .main-size-label {
+        font-size: 13px;
+    }
+
+    .main-size-rate {
+        font-size: 11px;
+    }
+
+    .main-size-description {
+        font-size: 11px;
+    }
+
+    .order-fields {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .main-title {
+        font-size: 19px;
+    }
+}
